@@ -145,8 +145,8 @@
       },
       "libraries": [
         {
-          "path": "/data/data/cn.classfun.droidvm/files/runtimes/panvk-v1/lib/libvirglrenderer.so",
-          "sha256": "993d6a9f7cd1b6bf3c790bd76bdea75380d8c2a8e09a22cd15704729684aaa69"
+          "path": "/data/data/cn.classfun.droidvm/files/runtimes/win-panvk-diag-v1/lib/libvirglrenderer.so",
+          "sha256": "cb619d0741415863745e638e10e3f34918ca3c77e9a41f8e437129589afd5cae"
         },
         {
           "path": "/data/data/cn.classfun.droidvm/lib/libcompat_a17.so",
@@ -157,7 +157,7 @@
           "sha256": "a4da78084c8527665a7d241900d602e9d2b189218d68a8673bb1c93b5773b3f9"
         }
       ],
-      "library_path": "/data/data/cn.classfun.droidvm/files/runtimes/panvk-v1/lib:/data/data/cn.classfun.droidvm/usr/lib:/system/lib64",
+      "library_path": "/data/data/cn.classfun.droidvm/files/runtimes/win-panvk-diag-v1/lib:/data/data/cn.classfun.droidvm/files/runtimes/panvk-v1/lib:/data/data/cn.classfun.droidvm/usr/lib:/system/lib64",
       "environment": {
         "GPU_DISPLAY_COPY_MODE": "cpu",
         "VKR_TEST_KBASE_NATIVE": "1",
