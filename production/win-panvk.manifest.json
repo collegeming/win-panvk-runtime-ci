@@ -141,7 +141,7 @@
       },
       "runtime": {
         "path": "/data/data/cn.classfun.droidvm/files/runtimes/win-panvk-diag-v1/bin/crosvm",
-        "sha256": "f9ae5eb26178a5e000cacaf36cb3be837396ad4d52ca990a40facc25b482ae7e"
+        "sha256": "2175ed5893ae160b53cf5e298e81b3481f28148abecf4ee9b53d5f6674201399"
       },
       "libraries": [
         {
